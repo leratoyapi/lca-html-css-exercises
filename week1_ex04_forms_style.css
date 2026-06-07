@@ -1,0 +1,18 @@
+
+table,th,td {
+  border: 2px solid black;
+  border-collapse: collapse;
+  
+}
+
+table {
+  width: 80%;
+}
+
+th {
+  width: 10%;
+}
+
+tr {
+  height: 100px;
+}
